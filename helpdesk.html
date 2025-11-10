@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Edahkind - Expert Financial Recovery Strategies | Get Your Finances Back on Track
+        </title>
+        <meta name="description" content=
+        "Professional financial recovery services in Greece. Edahkind specializes in debt restructuring, financial planning, and wealth restoration strategies. Contact us at +302754029756.">
+        <meta name="keywords" content=
+        "financial recovery, debt restructuring, financial planning, wealth restoration, financial services Greece, debt management, financial consulting">
+        <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+        <link rel="preload" href="./landing_images/logo.svg" as="image">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href=
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href=
+        "https://cdn.jsdelivr.net/npm/aframe@1.7.1/src/style/aframe.min.css">
+        <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #fafafa;
+        overflow-x: hidden;
+        }
+        .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        }
+        header {
+        background: linear-gradient(135deg, #F4DBCB 0%, #E7B4A0 100%);
+        box-shadow: 0 2px 15px rgba(217, 141, 114, 0.1);
+        position: relative;
+        z-index: 100;
+        }
+        .header-container {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        min-height: 85px;
+        gap: 40px;
+        padding: 15px 0;
+        }
+        .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        z-index: 101;
+        position: relative;
+        }
+        .logo-section img {
+        height: 45px;
+        width: auto;
+        display: block;
+        }
+        .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        }
+        .brand-name {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        font-weight: 700;
+        color: #8b4513;
+        letter-spacing: -0.02em;
+        }
+        .brand-tagline {
+        font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+        color: #a0522d;
+        font-weight: 500;
+        opacity: 0.85;
+        }
+        .nav-section {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        }
+        nav ul {
+        display: flex;
+        list-style: none;
+        gap: clamp(15px, 3vw, 35px);
+        align-items: center;
+        }
+        nav a {
+        text-decoration: none;
+        color: #5d4037;
+        font-weight: 500;
+        font-size: clamp(0.85rem, 1.8vw, 1rem);
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        }
+        nav a:hover {
+        background-color: rgba(139, 69, 19, 0.08);
+        color: #3e2723;
+        }
+        footer {
+        background: linear-gradient(135deg, #E7B4A0 0%, #D98D72 100%);
+        color: #3e2723;
+        padding: 50px 0 30px;
+        margin-top: auto;
+        }
+        .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+        margin-bottom: 35px;
+        }
+        .footer-section h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #3e2723;
+        letter-spacing: -0.01em;
+        }
+        .footer-section p, .footer-section a {
+        color: #5d4037;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 8px;
+        }
+        .footer-section a {
+        text-decoration: none;
+        transition: color 0.2s ease;
+        display: inline-block;
+        }
+        .footer-section a:hover {
+        color: #3e2723;
+        text-decoration: underline;
+        }
+        .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        }
+        .footer-bottom {
+        border-top: 1px solid rgba(93, 64, 55, 0.2);
+        padding-top: 25px;
+        text-align: center;
+        color: #5d4037;
+        font-size: 0.9rem;
+        }
+        .cookie-popup {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        right: 25px;
+        max-width: 420px;
+        background: #ffffff;
+        border: 1px solid #E7B4A0;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+        }
+        .cookie-popup.show {
+        display: block;
+        }
+        .cookie-popup p {
+        margin-bottom: 18px;
+        color: #2c3e50;
+        font-size: 0.9rem;
+        line-height: 1.6;
+        }
+        .cookie-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        }
+        .cookie-btn {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+        }
+        .cookie-accept {
+        background-color: #D98D72;
+        color: white;
+        }
+        .cookie-accept:hover {
+        background-color: #c77d67;
+        }
+        .cookie-reject {
+        background-color: #f5f5f5;
+        color: #555;
+        border: 1px solid #ddd;
+        }
+        .cookie-reject:hover {
+        background-color: #e8e8e8;
+        }
+        .cookie-learn {
+        background: none;
+        color: #D98D72;
+        text-decoration: underline;
+        border: none;
+        padding: 10px 5px;
+        }
+        .cookie-learn:hover {
+        color: #c77d67;
+        }
+        @media (max-width: 768px) {
+        .header-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+        min-height: auto;
+        padding: 20px 0;
+        }
+        .nav-section {
+        justify-content: center;
+        }
+        nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        }
+        nav a {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .footer-links {
+        justify-content: center;
+        }
+        .cookie-popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        bottom: auto;
+        right: auto;
+        width: 85%;
+        max-width: 450px;
+        padding: 30px;
+        }
+        .cookie-popup p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 22px;
+        }
+        .cookie-buttons {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .cookie-btn {
+        min-height: 50px;
+        font-size: 18px;
+        padding: 15px 20px;
+        }
+        }
+        @media (max-width: 480px) {
+        .container {
+        padding: 0 15px;
+        }
+        .brand-name {
+        font-size: 1.1rem;
+        }
+        .brand-tagline {
+        font-size: 0.75rem;
+        }
+        nav a {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        }
+        }
+        .contact-hero-section {
+        background: linear-gradient(135deg, rgba(217, 141, 114, 0.9), rgba(231, 180, 160, 0.9)), url('./landing_images/86923.jpg');
+        background-size: cover;
+        background-position: center;
+        min-height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+        color: white;
+        padding: 80px 20px;
+        }
+        .contact-hero-content {
+        max-width: 800px;
+        margin: 0 auto;
+        z-index: 2;
+        }
+        .contact-hero-title {
+        font-size: 3.2rem;
+        font-weight: 700;
+        margin-bottom: 24px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        line-height: 1.2;
+        }
+        .contact-hero-subtitle {
+        font-size: 1.3rem;
+        margin-bottom: 0;
+        opacity: 0.95;
+        font-weight: 300;
+        line-height: 1.6;
+        }
+        .contact-main-wrapper {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px;
+        background-color: #fafafa;
+        }
+        .contact-grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 60px;
+        align-items: start;
+        }
+        .contact-info-section {
+        background: white;
+        padding: 50px 40px;
+        border-radius: 16px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+        position: sticky;
+        top: 100px;
+        }
+        .contact-info-title {
+        font-size: 2.2rem;
+        color: #D98D72;
+        margin-bottom: 32px;
+        font-weight: 600;
+        border-bottom: 3px solid #F4DBCB;
+        padding-bottom: 16px;
+        }
+        .contact-departments {
+        display: grid;
+        gap: 32px;
+        margin-bottom: 40px;
+        }
+        .department-block {
+        border-left: 4px solid #E7B4A0;
+        padding-left: 24px;
+        position: relative;
+        }
+        .department-block::before {
+        content: '';
+        position: absolute;
+        left: -8px;
+        top: 8px;
+        width: 12px;
+        height: 12px;
+        background: #D98D72;
+        border-radius: 50%;
+        }
+        .dept-name {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 8px;
+        }
+        .dept-contact {
+        color: #666;
+        margin-bottom: 4px;
+        font-size: 0.95rem;
+        }
+        .dept-expertise {
+        color: #7f8c8d;
+        font-size: 0.9rem;
+        font-style: italic;
+        margin-top: 8px;
+        }
+        .main-contact-details {
+        background: linear-gradient(45deg, #F4DBCB, #E7B4A0);
+        padding: 28px;
+        border-radius: 12px;
+        margin-top: 40px;
+        }
+        .main-contact-title {
+        font-size: 1.3rem;
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-weight: 600;
+        }
+        .contact-detail-item {
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #34495e;
+        font-weight: 500;
+        }
+        .contact-form-section {
+        background: white;
+        border-radius: 20px;
+        padding: 50px 45px;
+        box-shadow: 0 12px 48px rgba(217, 141, 114, 0.15);
+        position: relative;
+        overflow: hidden;
+        }
+        .contact-form-section::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle, rgba(244, 219, 203, 0.3), transparent);
+        border-radius: 50%;
+        }
+        .form-title {
+        font-size: 2.4rem;
+        color: #2c3e50;
+        margin-bottom: 16px;
+        font-weight: 700;
+        position: relative;
+        z-index: 2;
+        }
+        .form-subtitle {
+        color: #7f8c8d;
+        margin-bottom: 40px;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        position: relative;
+        z-index: 2;
+        }
+        .smart-contact-form {
+        position: relative;
+        z-index: 2;
+        }
+        .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 24px;
+        }
+        .form-group {
+        display: flex;
+        flex-direction: column;
+        }
+        .form-group.full-width {
+        grid-column: 1 / -1;
+        }
+        .form-label {
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #2c3e50;
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        }
+        .form-input, .form-select, .form-textarea {
+        padding: 16px 20px;
+        border: 2px solid #e9ecef;
+        border-radius: 10px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        background: #fafafa;
+        box-sizing: border-box;
+        }
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+        outline: none;
+        border-color: #D98D72;
+        background: white;
+        box-shadow: 0 0 0 3px rgba(217, 141, 114, 0.1);
+        transform: translateY(-2px);
+        }
+        .form-select {
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23666' d='m2 0-2 2h4zm0 5 2-2h-4z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 16px center;
+        background-size: 12px;
+        }
+        .form-textarea {
+        resize: vertical;
+        min-height: 120px;
+        font-family: inherit;
+        }
+        .priority-selector {
+        display: flex;
+        gap: 12px;
+        margin-top: 8px;
+        }
+        .priority-option {
+        flex: 1;
+        padding: 12px 16px;
+        border: 2px solid #e9ecef;
+        border-radius: 8px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        background: white;
+        font-size: 0.9rem;
+        font-weight: 500;
+        }
+        .priority-option:hover {
+        border-color: #D98D72;
+        background: rgba(217, 141, 114, 0.05);
+        }
+        .priority-option.selected {
+        background: #D98D72;
+        color: white;
+        border-color: #D98D72;
+        }
+        .privacy-consent-group {
+        margin: 32px 0;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        border: 1px solid #e9ecef;
+        }
+        .privacy-checkbox-wrapper {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        }
+        .privacy-checkbox {
+        width: 20px;
+        height: 20px;
+        margin: 0;
+        cursor: pointer;
+        accent-color: #D98D72;
+        flex-shrink: 0;
+        margin-top: 2px;
+        }
+        .privacy-label {
+        color: #495057;
+        line-height: 1.5;
+        cursor: pointer;
+        font-size: 0.95rem;
+        }
+        .privacy-label a {
+        color: #D98D72;
+        text-decoration: underline;
+        font-weight: 600;
+        }
+        .privacy-label a:hover {
+        color: #c17a5e;
+        }
+        .submit-button {
+        background: linear-gradient(135deg, #D98D72, #E7B4A0);
+        color: white;
+        border: none;
+        padding: 18px 50px;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        box-shadow: 0 6px 20px rgba(217, 141, 114, 0.3);
+        width: 100%;
+        margin-top: 16px;
+        }
+        .submit-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 32px rgba(217, 141, 114, 0.4);
+        background: linear-gradient(135deg, #c17a5e, #d19e83);
+        }
+        .submit-button:active {
+        transform: translateY(-1px);
+        }
+        @media (max-width: 768px) {
+        .contact-hero-section {
+        min-height: 50vh;
+        padding: 60px 16px;
+        }
+        .contact-hero-title {
+        font-size: 2.4rem;
+        margin-bottom: 20px;
+        }
+        .contact-hero-subtitle {
+        font-size: 1.1rem;
+        }
+        .contact-main-wrapper {
+        padding: 40px 16px;
+        }
+        .contact-grid-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        }
+        .contact-info-section {
+        padding: 35px 25px;
+        position: static;
+        order: -1;
+        }
+        .contact-info-title {
+        font-size: 1.8rem;
+        margin-bottom: 24px;
+        }
+        .department-block {
+        padding-left: 20px;
+        }
+        .dept-name {
+        font-size: 1.2rem;
+        }
+        .contact-form-section {
+        padding: 35px 25px;
+        }
+        .form-title {
+        font-size: 2rem;
+        margin-bottom: 12px;
+        }
+        .form-subtitle {
+        font-size: 1rem;
+        margin-bottom: 32px;
+        }
+        .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 20px;
+        }
+        .form-input, .form-select, .form-textarea {
+        padding: 14px 16px;
+        width: 100%;
+        }
+        .priority-selector {
+        flex-direction: column;
+        gap: 8px;
+        }
+        .privacy-consent-group {
+        margin: 24px 0;
+        padding: 16px;
+        }
+        .submit-button {
+        padding: 16px 40px;
+        font-size: 1rem;
+        }
+        }
+        @media (max-width: 480px) {
+        .contact-hero-title {
+        font-size: 2rem;
+        }
+        .contact-info-section, .contact-form-section {
+        padding: 25px 20px;
+        }
+        .form-title {
+        font-size: 1.7rem;
+        }
+        .main-contact-details {
+        padding: 20px;
+        }
+        }
+        </style>
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Edahkind",
+        "url": "https://edahkind.github.io",
+        "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+302754029756",
+        "contactType": "customer service",
+        "email": "contact@edahkind.github.io"
+        },
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "149 Sayre St",
+        "addressLocality": "Elizabeth",
+        "postalCode": "07208",
+        "addressCountry": "US"
+        }
+        }
+        </script>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="header-container">
+                    <div class="logo-section">
+                        <img src="./landing_images/logo.svg" alt="Edahkind Logo">
+                        <div class="brand-text">
+                            <div class="brand-name">
+                                Edahkind
+                            </div>
+                            <div class="brand-tagline">
+                                Financial Recovery Experts
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-section">
+                        <nav>
+                            <ul>
+                                <li>
+                                    <a href="./">Home</a>
+                                </li>
+                                <li>
+                                    <a href="./helpdesk.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="./our-vision.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="./certification-tracks.html">Learning Program</a>
+                                </li>
+                                <li>
+                                    <a href="./partner-organizations.html">Partners</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="contact-hero-section">
+                <div class="contact-hero-content">
+                    <h1 class="contact-hero-title">
+                        Connect With Our Financial Recovery Experts
+                    </h1>
+                    <p class="contact-hero-subtitle">
+                        Ready to take control of your financial future? Our specialized team is
+                        here to guide you through every step of your recovery journey with
+                        personalized strategies and expert insights.
+                    </p>
+                </div>
+            </section>
+            <div class="contact-main-wrapper">
+                <div class="contact-grid-container">
+                    <div class="contact-info-section">
+                        <h2 class="contact-info-title">
+                            Our Expert Departments
+                        </h2>
+                        <div class="contact-departments">
+                            <div class="department-block">
+                                <h3 class="dept-name">
+                                    Debt Restructuring Team
+                                </h3>
+                                <p class="dept-contact">
+                                    Direct Line: +302754029756 ext. 101
+                                </p>
+                                <p class="dept-contact">
+                                Email: debt@edahkind.github.io
+                                </p>
+                                <p class="dept-expertise">
+                                    Specializing in comprehensive debt consolidation, negotiation
+                                    strategies, and sustainable payment plan development for both
+                                    personal and business financial challenges.
+                                </p>
+                            </div>
+                            <div class="department-block">
+                                <h3 class="dept-name">
+                                    Investment Recovery Division
+                                </h3>
+                                <p class="dept-contact">
+                                    Direct Line: +302754029756 ext. 102
+                                </p>
+                                <p class="dept-contact">
+                                Email: recovery@edahkind.github.io
+                                </p>
+                                <p class="dept-expertise">
+                                    Expert guidance on portfolio reconstruction, risk assessment,
+                                    and strategic investment planning to rebuild financial
+                                    stability after significant losses.
+                                </p>
+                            </div>
+                            <div class="department-block">
+                                <h3 class="dept-name">
+                                    Credit Restoration Services
+                                </h3>
+                                <p class="dept-contact">
+                                    Direct Line: +302754029756 ext. 103
+                                </p>
+                                <p class="dept-contact">
+                                Email: credit@edahkind.github.io
+                                </p>
+                                <p class="dept-expertise">
+                                    Focused on credit score improvement, dispute resolution, and
+                                    establishing healthy credit habits for long-term financial
+                                    health and opportunity access.
+                                </p>
+                            </div>
+                            <div class="department-block">
+                                <h3 class="dept-name">
+                                    Business Financial Advisory
+                                </h3>
+                                <p class="dept-contact">
+                                    Direct Line: +302754029756 ext. 104
+                                </p>
+                                <p class="dept-contact">
+                                Email: business@edahkind.github.io
+                                </p>
+                                <p class="dept-expertise">
+                                    Supporting small to medium enterprises with cash flow
+                                    management, operational efficiency improvements, and strategic
+                                    financial planning for sustainable growth.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="main-contact-details">
+                            <h3 class="main-contact-title">
+                                General Contact Information
+                            </h3>
+                            <div class="contact-detail-item">
+                                149 Sayre St, Elizabeth, NJ 07208
+                            </div>
+                            <div class="contact-detail-item">
+                                +302754029756
+                            </div>
+                            <div class="contact-detail-item">
+                                ️ contact@edahkind.github.io
+                            </div>
+                            <div class="contact-detail-item">
+                                Monday - Friday: 9:00 AM - 6:00 PM EET
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-section">
+                        <h2 class="form-title">
+                            Start Your Recovery Journey
+                        </h2>
+                        <p class="form-subtitle">
+                            Tell us about your specific financial situation, and we'll connect you
+                            with the right specialist who can provide targeted solutions for your
+                            unique challenges.
+                        </p>
+                        <form class="smart-contact-form" action="./thank-you.html" method="post">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" class=
+                                    "form-input" required="">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" class=
+                                    "form-input" required="">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input"
+                                    required="">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form-input"
+                                    required="">
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="inquiryType" class="form-label">Primary Area of
+                                Concern</label> <select id="inquiryType" name="inquiryType" class=
+                                "form-select" required="">
+                                    <option value="">
+                                        Select your main financial challenge...
+                                    </option>
+                                    <option value="debt-consolidation">
+                                        Overwhelming Debt & Monthly Payments
+                                    </option>
+                                    <option value="investment-losses">
+                                        Investment Portfolio Recovery
+                                    </option>
+                                    <option value="credit-repair">
+                                        Credit Score Improvement
+                                    </option>
+                                    <option value="business-financial">
+                                        Business Cash Flow Issues
+                                    </option>
+                                    <option value="bankruptcy-alternatives">
+                                        Exploring Alternatives to Bankruptcy
+                                    </option>
+                                    <option value="financial-planning">
+                                        Long-term Financial Strategy
+                                    </option>
+                                    <option value="emergency-consultation">
+                                        Urgent Financial Crisis
+                                    </option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="urgency" class="form-label">Timeline for Action</label>
+                                <div class="priority-selector">
+                                    <div class="priority-option" onclick=
+                                    "selectPriority(this, 'immediate')">
+                                        Immediate (Within 7 days)
+                                    </div>
+                                    <div class="priority-option" onclick=
+                                    "selectPriority(this, 'soon')">
+                                        Soon (Within 30 days)
+                                    </div>
+                                    <div class="priority-option" onclick=
+                                    "selectPriority(this, 'planning')">
+                                        Planning Phase (60+ days)
+                                    </div>
+                                </div><input type="hidden" id="urgencyLevel" name="urgencyLevel"
+                                required="">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="situation" class="form-label">Describe Your Current
+                                Situation</label> 
+                                <textarea id="situation" name="situation" class="form-textarea"
+                                placeholder=
+                                "Help us understand your financial challenges, goals, and any specific circumstances we should know about. The more detail you provide, the better we can match you with the right specialist and prepare for our consultation."
+                                rows="5" required=""></textarea>
+                            </div>
+                            <div class="privacy-consent-group">
+                                <div class="privacy-checkbox-wrapper">
+                                    <input type="checkbox" id="privacyConsent" name=
+                                    "privacyConsent" class="privacy-checkbox" required="">
+                                    <label for="privacyConsent" class="privacy-label">I agree to
+                                    the <a href="./privacy-rights.html" target="_blank">Privacy
+                                    Policy</a> and                                     understand that my personal information will be
+                                    used to provide financial consultation services and may be
+                                    shared with relevant department specialists within Edahkind.</label>
+                                </div>
+                            </div><button type="submit" class="submit-button">Connect Me With An
+                            Expert</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <script>
+            function selectPriority(element, value) {
+            document.querySelectorAll('.priority-option').forEach(opt => opt.classList.remove('selected'));
+            element.classList.add('selected');
+            document.getElementById('urgencyLevel').value = value;
+            }
+            </script>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>
+                            Contact Information
+                        </h3>
+                        <p>
+                            <strong>Address:</strong><br>
+                            149 Sayre St<br>
+                            Elizabeth, NJ 07208
+                        </p>
+                        <p>
+                            <strong>Phone:</strong> +302754029756
+                        </p>
+                        <p>
+                            <strong>Email:</strong> <a href=
+                            "mailto:contact@edahkind.github.io">contact@edahkind.github.io</a>
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Quick Links
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./">Home</a> <a href="./our-vision.html">About Us</a> <a href=
+                            "./certification-tracks.html">Learning Program</a> <a href=
+                            "./partner-organizations.html">Partners</a> <a href=
+                            "./helpdesk.html">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Legal
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./cookie-statement.html">Cookie Policy</a> <a href=
+                            "./privacy-rights.html">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                                                 © 2025 Edahkind. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div id="cookiePopup" class="cookie-popup">
+            <p>
+                Our website employs cookies to provide personalized content and analyze site
+                performance. These technologies help us deliver a better browsing experience and
+                understand how visitors interact with our platform.
+            </p>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept All
+                Cookies</button> <button class="cookie-btn cookie-reject" onclick=
+                "rejectCookies()">Decline All</button> <a href="./cookie-statement.html" class=
+                "cookie-btn cookie-learn">Cookie Settings</a>
+            </div>
+        </div>
+        <script>
+        function showCookiePopup() {
+        const popup = document.getElementById('cookiePopup');
+        const consent = localStorage.getItem('cookieConsent');
+        if (!consent) {
+        popup.classList.add('show');
+        }
+        }
+        function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        function rejectCookies() {
+        localStorage.setItem('cookieConsent', 'rejected');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(showCookiePopup, 1500);
+        });
+        </script>
+    </body>
+</html>

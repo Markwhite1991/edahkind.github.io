@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Edahkind - Expert Financial Recovery Strategies | Get Your Finances Back on Track
+        </title>
+        <meta name="description" content=
+        "Professional financial recovery services in Greece. Edahkind specializes in debt restructuring, financial planning, and wealth restoration strategies. Contact us at +302754029756.">
+        <meta name="keywords" content=
+        "financial recovery, debt restructuring, financial planning, wealth restoration, financial services Greece, debt management, financial consulting">
+        <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+        <link rel="preload" href="./landing_images/logo.svg" as="image">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href=
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href=
+        "https://cdn.jsdelivr.net/npm/aframe@1.7.1/src/style/aframe.min.css">
+        <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #fafafa;
+        overflow-x: hidden;
+        }
+        .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        }
+        header {
+        background: linear-gradient(135deg, #F4DBCB 0%, #E7B4A0 100%);
+        box-shadow: 0 2px 15px rgba(217, 141, 114, 0.1);
+        position: relative;
+        z-index: 100;
+        }
+        .header-container {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        min-height: 85px;
+        gap: 40px;
+        padding: 15px 0;
+        }
+        .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        z-index: 101;
+        position: relative;
+        }
+        .logo-section img {
+        height: 45px;
+        width: auto;
+        display: block;
+        }
+        .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        }
+        .brand-name {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        font-weight: 700;
+        color: #8b4513;
+        letter-spacing: -0.02em;
+        }
+        .brand-tagline {
+        font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+        color: #a0522d;
+        font-weight: 500;
+        opacity: 0.85;
+        }
+        .nav-section {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        }
+        nav ul {
+        display: flex;
+        list-style: none;
+        gap: clamp(15px, 3vw, 35px);
+        align-items: center;
+        }
+        nav a {
+        text-decoration: none;
+        color: #5d4037;
+        font-weight: 500;
+        font-size: clamp(0.85rem, 1.8vw, 1rem);
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        }
+        nav a:hover {
+        background-color: rgba(139, 69, 19, 0.08);
+        color: #3e2723;
+        }
+        footer {
+        background: linear-gradient(135deg, #E7B4A0 0%, #D98D72 100%);
+        color: #3e2723;
+        padding: 50px 0 30px;
+        margin-top: auto;
+        }
+        .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+        margin-bottom: 35px;
+        }
+        .footer-section h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #3e2723;
+        letter-spacing: -0.01em;
+        }
+        .footer-section p, .footer-section a {
+        color: #5d4037;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 8px;
+        }
+        .footer-section a {
+        text-decoration: none;
+        transition: color 0.2s ease;
+        display: inline-block;
+        }
+        .footer-section a:hover {
+        color: #3e2723;
+        text-decoration: underline;
+        }
+        .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        }
+        .footer-bottom {
+        border-top: 1px solid rgba(93, 64, 55, 0.2);
+        padding-top: 25px;
+        text-align: center;
+        color: #5d4037;
+        font-size: 0.9rem;
+        }
+        .cookie-popup {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        right: 25px;
+        max-width: 420px;
+        background: #ffffff;
+        border: 1px solid #E7B4A0;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+        }
+        .cookie-popup.show {
+        display: block;
+        }
+        .cookie-popup p {
+        margin-bottom: 18px;
+        color: #2c3e50;
+        font-size: 0.9rem;
+        line-height: 1.6;
+        }
+        .cookie-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        }
+        .cookie-btn {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+        }
+        .cookie-accept {
+        background-color: #D98D72;
+        color: white;
+        }
+        .cookie-accept:hover {
+        background-color: #c77d67;
+        }
+        .cookie-reject {
+        background-color: #f5f5f5;
+        color: #555;
+        border: 1px solid #ddd;
+        }
+        .cookie-reject:hover {
+        background-color: #e8e8e8;
+        }
+        .cookie-learn {
+        background: none;
+        color: #D98D72;
+        text-decoration: underline;
+        border: none;
+        padding: 10px 5px;
+        }
+        .cookie-learn:hover {
+        color: #c77d67;
+        }
+        @media (max-width: 768px) {
+        .header-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+        min-height: auto;
+        padding: 20px 0;
+        }
+        .nav-section {
+        justify-content: center;
+        }
+        nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        }
+        nav a {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .footer-links {
+        justify-content: center;
+        }
+        .cookie-popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        bottom: auto;
+        right: auto;
+        width: 85%;
+        max-width: 450px;
+        padding: 30px;
+        }
+        .cookie-popup p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 22px;
+        }
+        .cookie-buttons {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .cookie-btn {
+        min-height: 50px;
+        font-size: 18px;
+        padding: 15px 20px;
+        }
+        }
+        @media (max-width: 480px) {
+        .container {
+        padding: 0 15px;
+        }
+        .brand-name {
+        font-size: 1.1rem;
+        }
+        .brand-tagline {
+        font-size: 0.75rem;
+        }
+        nav a {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        }
+        }
+        .partners-main-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        width: 100%;
+        box-sizing: border-box;
+        }
+        .partners-hero-section {
+        background: linear-gradient(135deg, #D98D72, #E7B4A0);
+        padding: 80px 40px;
+        text-align: center;
+        margin-bottom: 60px;
+        border-radius: 20px;
+        position: relative;
+        overflow: hidden;
+        }
+        .partners-hero-section::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(255,255,255,0.1) 15deg, transparent 30deg);
+        animation: rotate-pattern 20s linear infinite;
+        }
+        @keyframes rotate-pattern {
+        to { transform: rotate(360deg); }
+        }
+        .partners-hero-title {
+        font-size: 3.2em;
+        color: #ffffff;
+        margin: 0 0 25px 0;
+        font-weight: 700;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        position: relative;
+        z-index: 2;
+        }
+        .partners-hero-subtitle {
+        font-size: 1.4em;
+        color: #ffffff;
+        margin: 0 auto 30px auto;
+        max-width: 600px;
+        line-height: 1.6;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        position: relative;
+        z-index: 2;
+        }
+        .partners-cta-button {
+        background: #ffffff;
+        color: #D98D72;
+        padding: 16px 35px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1em;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+        position: relative;
+        z-index: 3;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .partners-cta-button:hover {
+        background: #F4DBCB;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        .growth-opportunities-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        margin-bottom: 80px;
+        align-items: start;
+        }
+        .growth-content-left {
+        background: #F4DBCB;
+        padding: 45px;
+        border-radius: 25px;
+        transform: rotate(-1deg);
+        box-shadow: 0 10px 30px rgba(217, 141, 114, 0.15);
+        }
+        .growth-opportunities-title {
+        font-size: 2.6em;
+        color: #D98D72;
+        margin: 0 0 30px 0;
+        font-weight: 700;
+        transform: rotate(1deg);
+        }
+        .growth-opportunities-text {
+        font-size: 1.1em;
+        line-height: 1.7;
+        color: #333333;
+        margin: 0 0 25px 0;
+        }
+        .growth-features-list {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0 0 0;
+        }
+        .growth-features-list li {
+        padding: 12px 0 12px 40px;
+        position: relative;
+        font-size: 1.05em;
+        color: #444444;
+        border-bottom: 1px solid rgba(217, 141, 114, 0.3);
+        }
+        .growth-features-list li:before {
+        content: '→';
+        position: absolute;
+        left: 0;
+        top: 12px;
+        color: #D98D72;
+        font-size: 1.3em;
+        font-weight: bold;
+        }
+        .growth-visual-right {
+        background: url('./landing_images/42051697.jpg') center center/cover;
+        min-height: 450px;
+        border-radius: 25px;
+        position: relative;
+        transform: rotate(1deg);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        .growth-visual-right::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(45deg, rgba(217, 141, 114, 0.8), rgba(231, 180, 160, 0.6));
+        border-radius: 25px;
+        }
+        .expansion-potential-section {
+        background: linear-gradient(45deg, #E7B4A0, #F4DBCB);
+        padding: 70px 50px;
+        margin-bottom: 80px;
+        border-radius: 0;
+        clip-path: polygon(0 15%, 100% 0%, 100% 85%, 0% 100%);
+        text-align: center;
+        }
+        .expansion-title {
+        font-size: 2.8em;
+        color: #ffffff;
+        margin: 0 0 40px 0;
+        font-weight: 700;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .expansion-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        max-width: 900px;
+        margin: 0 auto;
+        }
+        .expansion-card {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 35px 25px;
+        border-radius: 20px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+        }
+        .expansion-card:hover {
+        transform: translateY(-8px);
+        }
+        .expansion-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 5px;
+        background: linear-gradient(90deg, #D98D72, #E7B4A0);
+        }
+        .expansion-card-number {
+        font-size: 2.5em;
+        font-weight: 800;
+        color: #D98D72;
+        margin: 0 0 20px 0;
+        display: block;
+        }
+        .expansion-card-title {
+        font-size: 1.3em;
+        font-weight: 600;
+        color: #333333;
+        margin: 0 0 15px 0;
+        }
+        .expansion-card-text {
+        font-size: 0.95em;
+        line-height: 1.6;
+        color: #666666;
+        margin: 0;
+        }
+        .future-partnerships-section {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+        margin-bottom: 60px;
+        background: #ffffff;
+        padding: 60px 40px;
+        border-radius: 30px;
+        box-shadow: 0 20px 50px rgba(217, 141, 114, 0.1);
+        position: relative;
+        }
+        .future-partnerships-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('./landing_images/08934.jpg') center center/cover;
+        opacity: 0.05;
+        border-radius: 30px;
+        }
+        .future-content-area {
+        flex: 1;
+        position: relative;
+        z-index: 2;
+        }
+        .future-partnerships-title {
+        font-size: 2.4em;
+        color: #D98D72;
+        margin: 0 0 25px 0;
+        font-weight: 700;
+        }
+        .future-partnerships-text {
+        font-size: 1.1em;
+        line-height: 1.8;
+        color: #444444;
+        margin: 0 0 30px 0;
+        }
+        .future-timeline {
+        position: relative;
+        padding-left: 60px;
+        }
+        .future-timeline::before {
+        content: '';
+        position: absolute;
+        left: 20px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: linear-gradient(to bottom, #D98D72, #E7B4A0);
+        }
+        .timeline-item {
+        position: relative;
+        margin-bottom: 35px;
+        padding: 20px 25px;
+        background: rgba(244, 219, 203, 0.3);
+        border-radius: 15px;
+        border-left: 4px solid #D98D72;
+        }
+        .timeline-item::before {
+        content: '';
+        position: absolute;
+        left: -65px;
+        top: 25px;
+        width: 15px;
+        height: 15px;
+        background: #D98D72;
+        border-radius: 50%;
+        border: 3px solid #ffffff;
+        box-shadow: 0 0 0 3px #D98D72;
+        }
+        .timeline-date {
+        font-size: 0.9em;
+        font-weight: 600;
+        color: #D98D72;
+        margin: 0 0 8px 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        }
+        .timeline-title {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #333333;
+        margin: 0 0 10px 0;
+        }
+        .timeline-description {
+        font-size: 0.95em;
+        line-height: 1.6;
+        color: #666666;
+        margin: 0;
+        }
+        .future-image-area {
+        flex: 1;
+        position: relative;
+        z-index: 2;
+        }
+        .future-image-container {
+        background: url('./landing_images/152946038.jpg') center center/cover;
+        height: 400px;
+        border-radius: 20px;
+        position: relative;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        .future-image-container::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(217, 141, 114, 0.4), rgba(231, 180, 160, 0.3));
+        border-radius: 20px;
+        }
+        @media (max-width: 768px) {
+        .partners-main-container {
+        padding: 0 15px;
+        }
+        .partners-hero-section {
+        padding: 50px 25px;
+        margin-bottom: 40px;
+        }
+        .partners-hero-title {
+        font-size: 2.2em;
+        }
+        .partners-hero-subtitle {
+        font-size: 1.1em;
+        }
+        .growth-opportunities-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 50px;
+        }
+        .growth-content-left,
+        .growth-visual-right {
+        transform: none;
+        }
+        .growth-content-left {
+        padding: 30px 25px;
+        }
+        .growth-opportunities-title {
+        font-size: 2.0em;
+        transform: none;
+        }
+        .growth-visual-right {
+        min-height: 300px;
+        order: -1;
+        }
+        .expansion-potential-section {
+        padding: 50px 25px;
+        clip-path: none;
+        margin-bottom: 50px;
+        }
+        .expansion-title {
+        font-size: 2.2em;
+        }
+        .expansion-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        }
+        .future-partnerships-section {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 25px;
+        }
+        .future-partnerships-title {
+        font-size: 2.0em;
+        }
+        .future-timeline {
+        padding-left: 50px;
+        }
+        .timeline-item::before {
+        left: -55px;
+        }
+        .future-image-container {
+        height: 250px;
+        }
+        }
+        @media (max-width: 480px) {
+        .partners-hero-title {
+        font-size: 1.8em;
+        }
+        .expansion-card {
+        padding: 25px 20px;
+        }
+        .expansion-card-number {
+        font-size: 2.0em;
+        }
+        .future-timeline {
+        padding-left: 40px;
+        }
+        .timeline-item {
+        padding: 15px 20px;
+        }
+        .timeline-item::before {
+        left: -48px;
+        width: 12px;
+        height: 12px;
+        }
+        }
+        </style>
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Edahkind",
+        "url": "https://edahkind.github.io",
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "149 Sayre St",
+        "addressLocality": "Elizabeth",
+        "postalCode": "07208",
+        "addressCountry": "US"
+        },
+        "telephone": "+302754029756",
+        "email": "contact@edahkind.github.io",
+        "description": "Financial recovery strategies and partnership development services in Greece market",
+        "foundingDate": "2023",
+        "serviceArea": {
+        "@type": "Country",
+        "name": "Greece"
+        }
+        }
+        </script>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="header-container">
+                    <div class="logo-section">
+                        <img src="./landing_images/logo.svg" alt="Edahkind Logo">
+                        <div class="brand-text">
+                            <div class="brand-name">
+                                Edahkind
+                            </div>
+                            <div class="brand-tagline">
+                                Financial Recovery Experts
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-section">
+                        <nav>
+                            <ul>
+                                <li>
+                                    <a href="./">Home</a>
+                                </li>
+                                <li>
+                                    <a href="./helpdesk.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="./our-vision.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="./certification-tracks.html">Learning Program</a>
+                                </li>
+                                <li>
+                                    <a href="./partner-organizations.html">Partners</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="partners-main-container">
+                <section class="partners-hero-section">
+                    <h1 class="partners-hero-title">
+                        Partnership Growth Opportunities
+                    </h1>
+                    <p class="partners-hero-subtitle">
+                        Join our expanding network of financial recovery specialists and unlock new
+                        revenue streams through collaborative partnerships designed for sustainable
+                        growth in 2025
+                    </p><a href="./helpdesk.html" class="partners-cta-button">Explore Partnership
+                    Options</a>
+                </section>
+                <section class="growth-opportunities-grid">
+                    <div class="growth-content-left">
+                        <h2 class="growth-opportunities-title">
+                            Strategic Alliance Development
+                        </h2>
+                        <p class="growth-opportunities-text">
+                            Our partnership program focuses on creating meaningful connections
+                            between financial professionals across the Greece market. We've
+                            designed a comprehensive framework that allows partners to leverage
+                            each other's expertise while maintaining independence and building
+                            sustainable revenue streams.
+                        </p>
+                        <p class="growth-opportunities-text">
+                            What makes our approach different? We don't believe in cookie-cutter
+                            partnerships. Each collaboration is tailored to complement the unique
+                            strengths and market positioning of both parties involved.
+                        </p>
+                        <ul class="growth-features-list">
+                            <li>Revenue sharing models adapted to your business structure
+                            </li>
+                            <li>Cross-referral systems with built-in tracking and analytics
+                            </li>
+                            <li>Joint educational program development opportunities
+                            </li>
+                            <li>Shared marketing resources and co-branding initiatives
+                            </li>
+                            <li>Technology platform integration and client management tools
+                            </li>
+                            <li>Performance-based incentive structures that reward growth
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="growth-visual-right"></div>
+                </section>
+                <section class="expansion-potential-section">
+                    <h2 class="expansion-title">
+                        Three-Phase Expansion Framework
+                    </h2>
+                    <div class="expansion-grid">
+                        <div class="expansion-card">
+                            <span class="expansion-card-number">01</span>
+                            <h3 class="expansion-card-title">
+                                Foundation Phase
+                            </h3>
+                            <p class="expansion-card-text">
+                                Establish partnership agreements, integrate systems, and develop
+                                joint service offerings. This typically takes 60-90 days and
+                                includes comprehensive training for all team members.
+                            </p>
+                        </div>
+                        <div class="expansion-card">
+                            <span class="expansion-card-number">02</span>
+                            <h3 class="expansion-card-title">
+                                Growth Phase
+                            </h3>
+                            <p class="expansion-card-text">
+                                Launch collaborative marketing campaigns, implement cross-referral
+                                programs, and begin revenue sharing. Partners typically see initial
+                                results within 120 days of implementation.
+                            </p>
+                        </div>
+                        <div class="expansion-card">
+                            <span class="expansion-card-number">03</span>
+                            <h3 class="expansion-card-title">
+                                Scale Phase
+                            </h3>
+                            <p class="expansion-card-text">
+                                Expand into new market segments, develop advanced service packages,
+                                and explore additional partnership opportunities. This phase
+                                focuses on long-term sustainable growth.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <section class="future-partnerships-section">
+                    <div class="future-content-area">
+                        <h2 class="future-partnerships-title">
+                            Partnership Development Roadmap
+                        </h2>
+                        <p class="future-partnerships-text">
+                            We've mapped out specific milestones and opportunities for partnership
+                            development throughout 2025. This timeline reflects realistic
+                            expectations while maintaining ambitious growth targets that benefit
+                            all parties involved.
+                        </p>
+                        <div class="future-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-date">
+                                    July 2025
+                                </div>
+                                <h4 class="timeline-title">
+                                    Regional Partner Expansion
+                                </h4>
+                                <p class="timeline-description">
+                                    Launch partnerships with financial advisory firms across major
+                                    Greek cities including Athens, Thessaloniki, and Patras. Focus
+                                    on establishing strong local market presence.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">
+                                    September 2025
+                                </div>
+                                <h4 class="timeline-title">
+                                    Technology Integration Phase
+                                </h4>
+                                <p class="timeline-description">
+                                    Complete platform integration allowing seamless client
+                                    management and referral tracking between partner organizations.
+                                    This includes mobile app connectivity and real-time reporting.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">
+                                    November 2025
+                                </div>
+                                <h4 class="timeline-title">
+                                    Joint Program Launch
+                                </h4>
+                                <p class="timeline-description">
+                                    Introduce collaborative educational programs and specialized
+                                    financial recovery services developed jointly by partner firms.
+                                    These programs will serve as premium offerings in the market.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">
+                                    February 2026
+                                </div>
+                                <h4 class="timeline-title">
+                                    International Expansion Planning
+                                </h4>
+                                <p class="timeline-description">
+                                    Begin exploring partnerships beyond Greece borders,
+                                    particularly focusing on EU markets where regulatory frameworks
+                                    align with our established practices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="future-image-area">
+                        <div class="future-image-container"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>
+                            Contact Information
+                        </h3>
+                        <p>
+                            <strong>Address:</strong><br>
+                            149 Sayre St<br>
+                            Elizabeth, NJ 07208
+                        </p>
+                        <p>
+                            <strong>Phone:</strong> +302754029756
+                        </p>
+                        <p>
+                            <strong>Email:</strong> <a href=
+                            "mailto:contact@edahkind.github.io">contact@edahkind.github.io</a>
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Quick Links
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./">Home</a> <a href="./our-vision.html">About Us</a> <a href=
+                            "./certification-tracks.html">Learning Program</a> <a href=
+                            "./partner-organizations.html">Partners</a> <a href=
+                            "./helpdesk.html">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Legal
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./cookie-statement.html">Cookie Policy</a> <a href=
+                            "./privacy-rights.html">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                                                 © 2025 Edahkind. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div id="cookiePopup" class="cookie-popup">
+            <p>
+                Our website employs cookies to provide personalized content and analyze site
+                performance. These technologies help us deliver a better browsing experience and
+                understand how visitors interact with our platform.
+            </p>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept All
+                Cookies</button> <button class="cookie-btn cookie-reject" onclick=
+                "rejectCookies()">Decline All</button> <a href="./cookie-statement.html" class=
+                "cookie-btn cookie-learn">Cookie Settings</a>
+            </div>
+        </div>
+        <script>
+        function showCookiePopup() {
+        const popup = document.getElementById('cookiePopup');
+        const consent = localStorage.getItem('cookieConsent');
+        if (!consent) {
+        popup.classList.add('show');
+        }
+        }
+        function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        function rejectCookies() {
+        localStorage.setItem('cookieConsent', 'rejected');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(showCookiePopup, 1500);
+        });
+        </script>
+    </body>
+</html>

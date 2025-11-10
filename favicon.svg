@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="faviconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e2d4"/>
+      <stop offset="45%" stop-color="#eab89f"/>
+      <stop offset="100%" stop-color="#d68064"/>
+    </linearGradient>
+    <linearGradient id="faviconAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5f3b2f"/>
+      <stop offset="100%" stop-color="#8f4c31"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="80" height="80" rx="24" ry="24" fill="url(#faviconGradient)"/>
+  <path d="M32 30h32a4 4 0 0 1 0 8H38v8h19a4 4 0 0 1 0 8H38v8h20a4 4 0 0 1 0 8H32c-2.8 0-5-2.2-5-5V35c0-2.8 2.2-5 5-5z"
+        fill="#ffffff" opacity="0.96"/>
+  <path d="M36 34h24a1.8 1.8 0 0 1 0 3.6H41.5c-1.2 0-2.1 0.9-2.1 2v4.4c0 1.1 0.9 2 2.1 2H51a1.8 1.8 0 0 1 0 3.6H41.5c-1.2 0-2.1 0.9-2.1 2v4.4c0 1.1 0.9 2 2.1 2h16.5a1.8 1.8 0 0 1 0 3.6H36c-1.7 0-3-1.3-3-3V37c0-1.7 1.3-3 3-3z"
+        fill="url(#faviconAccent)" opacity="0.8"/>
+  <path d="M28 62c7 7.2 18 11 32 11c-15 4.2-28.5 1-38-7.8Z"
+        fill="rgba(255,255,255,0.25)"/>
+</svg>

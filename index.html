@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Edahkind - Expert Financial Recovery Strategies | Get Your Finances Back on Track
+        </title>
+        <meta name="description" content=
+        "Professional financial recovery services in Greece. Edahkind specializes in debt restructuring, financial planning, and wealth restoration strategies. Contact us at contact@edahkind.github.io.">
+        <meta name="keywords" content=
+        "financial recovery, debt restructuring, financial planning, wealth restoration, financial services Greece, debt management, financial consulting">
+        <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+        <link rel="preload" href="./landing_images/logo.svg" as="image">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href=
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href=
+        "https://cdn.jsdelivr.net/npm/aframe@1.7.1/src/style/aframe.min.css">
+        <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #fafafa;
+        overflow-x: hidden;
+        }
+        .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        }
+        header {
+        background: linear-gradient(135deg, #F4DBCB 0%, #E7B4A0 100%);
+        box-shadow: 0 2px 15px rgba(217, 141, 114, 0.1);
+        position: relative;
+        z-index: 100;
+        }
+        .header-container {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        min-height: 85px;
+        gap: 40px;
+        padding: 15px 0;
+        }
+        .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        z-index: 101;
+        position: relative;
+        }
+        .logo-section img {
+        height: 45px;
+        width: auto;
+        display: block;
+        }
+        .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        }
+        .brand-name {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        font-weight: 700;
+        color: #8b4513;
+        letter-spacing: -0.02em;
+        }
+        .brand-tagline {
+        font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+        color: #a0522d;
+        font-weight: 500;
+        opacity: 0.85;
+        }
+        .nav-section {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        }
+        nav ul {
+        display: flex;
+        list-style: none;
+        gap: clamp(15px, 3vw, 35px);
+        align-items: center;
+        }
+        nav a {
+        text-decoration: none;
+        color: #5d4037;
+        font-weight: 500;
+        font-size: clamp(0.85rem, 1.8vw, 1rem);
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        }
+        nav a:hover {
+        background-color: rgba(139, 69, 19, 0.08);
+        color: #3e2723;
+        }
+        footer {
+        background: linear-gradient(135deg, #E7B4A0 0%, #D98D72 100%);
+        color: #3e2723;
+        padding: 50px 0 30px;
+        margin-top: auto;
+        }
+        .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+        margin-bottom: 35px;
+        }
+        .footer-section h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #3e2723;
+        letter-spacing: -0.01em;
+        }
+        .footer-section p, .footer-section a {
+        color: #5d4037;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 8px;
+        }
+        .footer-section a {
+        text-decoration: none;
+        transition: color 0.2s ease;
+        display: inline-block;
+        }
+        .footer-section a:hover {
+        color: #3e2723;
+        text-decoration: underline;
+        }
+        .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        }
+        .footer-bottom {
+        border-top: 1px solid rgba(93, 64, 55, 0.2);
+        padding-top: 25px;
+        text-align: center;
+        color: #5d4037;
+        font-size: 0.9rem;
+        }
+        .cookie-popup {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        right: 25px;
+        max-width: 420px;
+        background: #ffffff;
+        border: 1px solid #E7B4A0;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+        }
+        .cookie-popup.show {
+        display: block;
+        }
+        .cookie-popup p {
+        margin-bottom: 18px;
+        color: #2c3e50;
+        font-size: 0.9rem;
+        line-height: 1.6;
+        }
+        .cookie-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        }
+        .cookie-btn {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+        }
+        .cookie-accept {
+        background-color: #D98D72;
+        color: white;
+        }
+        .cookie-accept:hover {
+        background-color: #c77d67;
+        }
+        .cookie-reject {
+        background-color: #f5f5f5;
+        color: #555;
+        border: 1px solid #ddd;
+        }
+        .cookie-reject:hover {
+        background-color: #e8e8e8;
+        }
+        .cookie-learn {
+        background: none;
+        color: #D98D72;
+        text-decoration: underline;
+        border: none;
+        padding: 10px 5px;
+        }
+        .cookie-learn:hover {
+        color: #c77d67;
+        }
+        @media (max-width: 768px) {
+        .header-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+        min-height: auto;
+        padding: 20px 0;
+        }
+        .nav-section {
+        justify-content: center;
+        }
+        nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        }
+        nav a {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .footer-links {
+        justify-content: center;
+        }
+        .cookie-popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        bottom: auto;
+        right: auto;
+        width: 85%;
+        max-width: 450px;
+        padding: 30px;
+        }
+        .cookie-popup p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 22px;
+        }
+        .cookie-buttons {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .cookie-btn {
+        min-height: 50px;
+        font-size: 18px;
+        padding: 15px 20px;
+        }
+        }
+        @media (max-width: 480px) {
+        .container {
+        padding: 0 15px;
+        }
+        .brand-name {
+        font-size: 1.1rem;
+        }
+        .brand-tagline {
+        font-size: 0.75rem;
+        }
+        nav a {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        }
+        }
+        .custom-page-wrapper {
+        width: 100%;
+        margin: 0 auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow-x: hidden;
+        }
+        .hero-section-main {
+        background: linear-gradient(135deg, #D98D72 0%, #E7B4A0 50%, #F4DBCB 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        position: relative;
+        padding: 0;
+        }
+        .hero-journey-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 60px 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        }
+        .hero-content-left {
+        z-index: 10;
+        }
+        .hero-title-main {
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: #fff;
+        line-height: 1.1;
+        margin-bottom: 30px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .hero-subtitle {
+        font-size: 1.3rem;
+        color: #fff;
+        margin-bottom: 40px;
+        line-height: 1.6;
+        opacity: 0.95;
+        }
+        .progress-journey {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 40px;
+        }
+        .progress-step {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: #fff;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        position: relative;
+        }
+        .progress-step.active {
+        background: #fff;
+        color: #D98D72;
+        transform: scale(1.1);
+        }
+        .progress-connector {
+        width: 40px;
+        height: 3px;
+        background: rgba(255,255,255,0.3);
+        transition: all 0.3s ease;
+        }
+        .progress-connector.active {
+        background: #fff;
+        }
+        .hero-cta-button {
+        background: #fff;
+        color: #D98D72;
+        padding: 18px 40px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero-cta-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        color: #D98D72;
+        text-decoration: none;
+        }
+        .hero-visual-right {
+        position: relative;
+        height: 500px;
+        }
+        .hero-image-container {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+        background-image: url('./landing_images/96243.jpg');
+        background-size: cover;
+        background-position: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(45deg, rgba(217,141,114,0.3), rgba(244,219,203,0.2));
+        border-radius: 20px;
+        }
+        .learning-path-section {
+        padding: 100px 0;
+        background: #fff;
+        position: relative;
+        }
+        .learning-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+        }
+        .section-header-learning {
+        text-align: center;
+        margin-bottom: 80px;
+        }
+        .section-title-learning {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 20px;
+        }
+        .section-desc-learning {
+        font-size: 1.2rem;
+        color: #666;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+        }
+        .path-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+        }
+        .path-card {
+        background: linear-gradient(135deg, #F4DBCB 0%, #E7B4A0 100%);
+        border-radius: 15px;
+        padding: 40px 30px;
+        text-align: center;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        }
+        .path-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(217,141,114,0.2);
+        }
+        .path-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: #D98D72;
+        margin: 0 auto 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: #fff;
+        }
+        .path-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 15px;
+        }
+        .path-description {
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 25px;
+        }
+        .path-features {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        }
+        .path-features li {
+        padding: 8px 0;
+        color: #333;
+        position: relative;
+        padding-left: 20px;
+        }
+        .path-features li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        color: #D98D72;
+        font-weight: bold;
+        }
+        .skills-tracker-section {
+        padding: 100px 0;
+        background: linear-gradient(45deg, #D98D72, #E7B4A0);
+        position: relative;
+        overflow: hidden;
+        }
+        .skills-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        }
+        .skills-content-left {
+        color: #fff;
+        }
+        .skills-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 30px;
+        line-height: 1.2;
+        }
+        .skills-description {
+        font-size: 1.2rem;
+        line-height: 1.7;
+        margin-bottom: 40px;
+        opacity: 0.95;
+        }
+        .skills-metrics {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        margin-bottom: 40px;
+        }
+        .metric-item {
+        text-align: center;
+        padding: 20px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        }
+        .metric-number {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        display: block;
+        }
+        .metric-label {
+        font-size: 0.9rem;
+        opacity: 0.9;
+        }
+        .skills-cta {
+        background: #fff;
+        color: #D98D72;
+        padding: 16px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-block;
+        transition: all 0.3s ease;
+        }
+        .skills-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        color: #D98D72;
+        text-decoration: none;
+        }
+        .skills-visual-right {
+        position: relative;
+        height: 500px;
+        background-image: url('./landing_images/145209.jpg');
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        overflow: hidden;
+        }
+        .skills-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(217,141,114,0.2));
+        }
+        .outcomes-section {
+        padding: 100px 0;
+        background: #fff;
+        position: relative;
+        }
+        .outcomes-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+        }
+        .outcomes-header {
+        text-align: center;
+        margin-bottom: 80px;
+        }
+        .outcomes-title {
+        font-size: 2.6rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 25px;
+        }
+        .outcomes-subtitle {
+        font-size: 1.3rem;
+        color: #666;
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.6;
+        }
+        .outcomes-zigzag {
+        display: grid;
+        gap: 60px;
+        }
+        .outcome-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        }
+        .outcome-row:nth-child(even) .outcome-content {
+        order: 2;
+        }
+        .outcome-row:nth-child(even) .outcome-visual {
+        order: 1;
+        }
+        .outcome-content {
+        padding: 40px;
+        background: linear-gradient(135deg, #F4DBCB 0%, rgba(231,180,160,0.3) 100%);
+        border-radius: 20px;
+        position: relative;
+        }
+        .outcome-number {
+        position: absolute;
+        top: -20px;
+        right: 30px;
+        width: 60px;
+        height: 60px;
+        background: #D98D72;
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        }
+        .outcome-title {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 20px;
+        }
+        .outcome-description {
+        color: #555;
+        line-height: 1.7;
+        margin-bottom: 25px;
+        }
+        .outcome-benefits {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        }
+        .outcome-benefits li {
+        padding: 10px 0;
+        color: #333;
+        position: relative;
+        padding-left: 25px;
+        }
+        .outcome-benefits li::before {
+        content: "→";
+        position: absolute;
+        left: 0;
+        color: #D98D72;
+        font-weight: bold;
+        }
+        .outcome-visual {
+        height: 300px;
+        border-radius: 15px;
+        background: #E7B4A0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 4rem;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+        }
+        .community-section {
+        padding: 100px 0;
+        background: linear-gradient(180deg, #F4DBCB 0%, #E7B4A0 100%);
+        position: relative;
+        }
+        .community-container {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 0 40px;
+        }
+        .community-header {
+        text-align: center;
+        margin-bottom: 80px;
+        }
+        .community-title {
+        font-size: 2.7rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 25px;
+        }
+        .community-subtitle {
+        font-size: 1.2rem;
+        color: #555;
+        max-width: 650px;
+        margin: 0 auto;
+        line-height: 1.6;
+        }
+        .community-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin-bottom: 60px;
+        }
+        .feature-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 40px 30px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+        position: relative;
+        }
+        .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .feature-icon {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #D98D72, #E7B4A0);
+        margin: 0 auto 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        color: #fff;
+        }
+        .feature-title {
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 20px;
+        }
+        .feature-description {
+        color: #666;
+        line-height: 1.6;
+        }
+        .community-testimonials {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 60px;
+        }
+        .testimonial-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        display: flex;
+        gap: 20px;
+        }
+        .testimonial-avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background-size: cover;
+        background-position: center;
+        flex-shrink: 0;
+        }
+        .testimonial-avatar.avatar-1 {
+        background-image: url('./landing_images/47635.jpg');
+        }
+        .testimonial-avatar.avatar-2 {
+        background-image: url('./landing_images/5398.jpg');
+        }
+        .testimonial-content {
+        flex: 1;
+        }
+        .testimonial-text {
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        font-style: italic;
+        }
+        .testimonial-author {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+        }
+        .testimonial-role {
+        font-size: 0.9rem;
+        color: #888;
+        }
+        .community-cta-wrapper {
+        text-align: center;
+        background-image: url('./landing_images/971528.jpg');
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        padding: 80px 40px;
+        position: relative;
+        overflow: hidden;
+        }
+        .community-cta-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(217,141,114,0.8), rgba(231,180,160,0.7));
+        border-radius: 20px;
+        }
+        .community-cta-content {
+        position: relative;
+        z-index: 10;
+        color: #fff;
+        }
+        .cta-final-title {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .cta-final-text {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        opacity: 0.95;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+        }
+        .cta-final-button {
+        background: #fff;
+        color: #D98D72;
+        padding: 18px 45px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        display: inline-block;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+        .cta-final-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        color: #D98D72;
+        text-decoration: none;
+        }
+        @media (max-width: 768px) {
+        .hero-journey-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 20px;
+        }
+        .hero-title-main {
+        font-size: 2.5rem;
+        }
+        .hero-visual-right {
+        height: 300px;
+        }
+        .progress-journey {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .progress-connector {
+        width: 3px;
+        height: 30px;
+        }
+        .section-title-learning,
+        .skills-title,
+        .outcomes-title,
+        .community-title {
+        font-size: 2rem;
+        }
+        .path-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .skills-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 20px;
+        }
+        .skills-visual-right {
+        height: 250px;
+        }
+        .outcomes-container,
+        .community-container,
+        .learning-container {
+        padding: 0 20px;
+        }
+        .outcome-row {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .outcome-row:nth-child(even) .outcome-content,
+        .outcome-row:nth-child(even) .outcome-visual {
+        order: initial;
+        }
+        .community-testimonials {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        }
+        .testimonial-card {
+        flex-direction: column;
+        text-align: center;
+        }
+        .community-cta-wrapper {
+        padding: 50px 20px;
+        }
+        .skills-metrics {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        }
+        }
+        @media (max-width: 480px) {
+        .hero-title-main {
+        font-size: 2rem;
+        }
+        .hero-subtitle {
+        font-size: 1.1rem;
+        }
+        .progress-step {
+        width: 50px;
+        height: 50px;
+        font-size: 1rem;
+        }
+        .section-title-learning,
+        .skills-title,
+        .outcomes-title,
+        .community-title {
+        font-size: 1.8rem;
+        }
+        .path-card,
+        .outcome-content,
+        .feature-card {
+        padding: 25px 20px;
+        }
+        }
+        </style>
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@graph": [
+        {
+        "@type": "Organization",
+        "name": "Edahkind",
+        "url": "https://edahkind.github.io",
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "149 Sayre St",
+        "addressLocality": "Elizabeth",
+        "postalCode": "07208",
+        "addressCountry": "US"
+        },
+                  "telephone": "",
+          "email": "contact@edahkind.github.io"
+        },
+        {
+        "@type": "Service",
+        "name": "Financial Recovery Strategies",
+        "provider": {
+        "@type": "Organization",
+        "name": "Edahkind"
+        },
+        "description": "Comprehensive financial recovery education and skill development programs",
+        "areaServed": "Greece"
+        },
+        {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+        {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://edahkind.github.io/"
+        }
+        ]
+        }
+        ]
+        }
+        </script>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="header-container">
+                    <div class="logo-section">
+                        <img src="./landing_images/logo.svg" alt="Edahkind Logo">
+                        <div class="brand-text">
+                            <div class="brand-name">
+                                Edahkind
+                            </div>
+                            <div class="brand-tagline">
+                                Financial Recovery Experts
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-section">
+                        <nav>
+                            <ul>
+                                <li>
+                                    <a href="./">Home</a>
+                                </li>
+                                <li>
+                                    <a href="./helpdesk.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="./our-vision.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="./certification-tracks.html">Learning Program</a>
+                                </li>
+                                <li>
+                                    <a href="./partner-organizations.html">Partners</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="custom-page-wrapper">
+                <section class="hero-section-main">
+                    <div class="hero-journey-container">
+                        <div class="hero-content-left">
+                            <h1 class="hero-title-main">
+                                Transform Your Financial Future Through Smart Recovery
+                            </h1>
+                            <p class="hero-subtitle">
+                                Master proven strategies that help you rebuild financial stability.
+                                Our step-by-step approach guides you from uncertainty to
+                                confidence, with practical skills you can start using immediately.
+                            </p>
+                            <div class="progress-journey">
+                                <div class="progress-step active">
+                                    1
+                                </div>
+                                <div class="progress-connector active"></div>
+                                <div class="progress-step">
+                                    2
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    3
+                                </div>
+                            </div><a href="./certification-tracks.html" class=
+                            "hero-cta-button">Start Your Journey</a>
+                        </div>
+                        <div class="hero-visual-right">
+                            <div class="hero-image-container">
+                                <div class="hero-overlay"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="learning-path-section">
+                    <div class="learning-container">
+                        <div class="section-header-learning">
+                            <h2 class="section-title-learning">
+                                Your Learning Path Visualization
+                            </h2>
+                            <p class="section-desc-learning">
+                                Follow a structured approach that takes you from basic concepts to
+                                advanced strategies. Each module builds on the previous one,
+                                creating a solid foundation for lasting change.
+                            </p>
+                        </div>
+                        <div class="path-grid">
+                            <div class="path-card">
+                                <div class="path-icon"></div>
+                                <h3 class="path-title">
+                                    Assessment & Analysis
+                                </h3>
+                                <p class="path-description">
+                                    Begin with a comprehensive review of your current situation.
+                                    We'll help you identify patterns and opportunities that others
+                                    might miss.
+                                </p>
+                                <ul class="path-features">
+                                    <li>Personal financial audit techniques
+                                    </li>
+                                    <li>Debt restructuring fundamentals
+                                    </li>
+                                    <li>Cash flow optimization methods
+                                    </li>
+                                    <li>Priority setting frameworks
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="path-card">
+                                <div class="path-icon"></div>
+                                <h3 class="path-title">
+                                    Strategic Planning
+                                </h3>
+                                <p class="path-description">
+                                    Develop actionable plans that fit your unique circumstances.
+                                    Learn to create realistic timelines and measurable milestones.
+                                </p>
+                                <ul class="path-features">
+                                    <li>Goal setting methodologies
+                                    </li>
+                                    <li>Resource allocation strategies
+                                    </li>
+                                    <li>Risk management principles
+                                    </li>
+                                    <li>Contingency planning approaches
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="path-card">
+                                <div class="path-icon"></div>
+                                <h3 class="path-title">
+                                    Implementation & Growth
+                                </h3>
+                                <p class="path-description">
+                                    Put your knowledge into practice with guided exercises and
+                                    real-world applications that accelerate your progress.
+                                </p>
+                                <ul class="path-features">
+                                    <li>Daily management systems
+                                    </li>
+                                    <li>Progress tracking tools
+                                    </li>
+                                    <li>Adjustment strategies
+                                    </li>
+                                    <li>Scaling techniques
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="skills-tracker-section">
+                    <div class="skills-container">
+                        <div class="skills-content-left">
+                            <h2 class="skills-title">
+                                Skill Development That Actually Works
+                            </h2>
+                            <p class="skills-description">
+                                Stop wondering if you're making progress. Our systematic approach
+                                helps you build competence in key areas while tracking your
+                                development every step of the way. You'll see exactly where you
+                                stand and what comes next.
+                            </p>
+                            <div class="skills-metrics">
+                                <div class="metric-item">
+                                    <span class="metric-number">12</span> <span class=
+                                    "metric-label">Core Skill Areas</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">85%</span> <span class=
+                                    "metric-label">Success Rate</span>
+                                </div>
+                            </div><a href="./our-vision.html" class="skills-cta">Learn More</a>
+                        </div>
+                        <div class="skills-visual-right">
+                            <div class="skills-overlay"></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="outcomes-section">
+                    <div class="outcomes-container">
+                        <div class="outcomes-header">
+                            <h2 class="outcomes-title">
+                                Personalized Outcomes You Can Measure
+                            </h2>
+                            <p class="outcomes-subtitle">
+                                Everyone starts from a different place, which is why we focus on
+                                individual progress rather than one-size-fits-all solutions. Here's
+                                what personalized success looks like.
+                            </p>
+                        </div>
+                        <div class="outcomes-zigzag">
+                            <div class="outcome-row">
+                                <div class="outcome-content">
+                                    <div class="outcome-number">
+                                        01
+                                    </div>
+                                    <h3 class="outcome-title">
+                                        Clarity in Complex Situations
+                                    </h3>
+                                    <p class="outcome-description">
+                                        Learn to cut through financial confusion and see clear
+                                        paths forward. Many people get stuck because they can't
+                                        organize their thoughts effectively.
+                                    </p>
+                                    <ul class="outcome-benefits">
+                                        <li>Decision-making frameworks that reduce overwhelm
+                                        </li>
+                                        <li>Tools for breaking down complex problems
+                                        </li>
+                                        <li>Methods for prioritizing competing demands
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="outcome-visual"></div>
+                            </div>
+                            <div class="outcome-row">
+                                <div class="outcome-content">
+                                    <div class="outcome-number">
+                                        02
+                                    </div>
+                                    <h3 class="outcome-title">
+                                        Confidence in Your Abilities
+                                    </h3>
+                                    <p class="outcome-description">
+                                        Build genuine competence that translates into lasting
+                                        confidence. This isn't about motivation – it's about
+                                        developing skills that work consistently.
+                                    </p>
+                                    <ul class="outcome-benefits">
+                                        <li>Practical experience with proven methods
+                                        </li>
+                                        <li>Understanding of why strategies work
+                                        </li>
+                                        <li>Ability to adapt approaches to new situations
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="outcome-visual"></div>
+                            </div>
+                            <div class="outcome-row">
+                                <div class="outcome-content">
+                                    <div class="outcome-number">
+                                        03
+                                    </div>
+                                    <h3 class="outcome-title">
+                                        Systems That Support Long-term Success
+                                    </h3>
+                                    <p class="outcome-description">
+                                        Create sustainable habits and processes that keep working
+                                        even when life gets complicated. Good systems reduce the
+                                        need for constant decision-making.
+                                    </p>
+                                    <ul class="outcome-benefits">
+                                        <li>Automated tracking and review processes
+                                        </li>
+                                        <li>Early warning systems for potential problems
+                                        </li>
+                                        <li>Maintenance routines that prevent backsliding
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="outcome-visual"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="community-section">
+                    <div class="community-container">
+                        <div class="community-header">
+                            <h2 class="community-title">
+                                Community Features That Make a Difference
+                            </h2>
+                            <p class="community-subtitle">
+                                Learning happens faster when you're connected to others who
+                                understand your challenges. Our community provides practical
+                                support without the typical online drama.
+                            </p>
+                        </div>
+                        <div class="community-features">
+                            <div class="feature-card">
+                                <div class="feature-icon"></div>
+                                <h3 class="feature-title">
+                                    Accountability Partners
+                                </h3>
+                                <p class="feature-description">
+                                    Get matched with someone at a similar stage who can help you
+                                    stay on track. Regular check-ins keep you moving forward even
+                                    when motivation wavers.
+                                </p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon"></div>
+                                <h3 class="feature-title">
+                                    Case Study Reviews
+                                </h3>
+                                <p class="feature-description">
+                                    Learn from real situations (with details changed for privacy).
+                                    See how principles apply in different contexts and
+                                    circumstances.
+                                </p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon"></div>
+                                <h3 class="feature-title">
+                                    Resource Library
+                                </h3>
+                                <p class="feature-description">
+                                    Access templates, calculators, and reference materials that
+                                    members have tested and refined. No need to start from scratch.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="community-testimonials">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar avatar-1"></div>
+                                <div class="testimonial-content">
+                                    <p class="testimonial-text">
+                                        "The accountability system here actually works. Having
+                                        someone check in weekly made all the difference in staying
+                                        consistent with my planning."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        Michael Rodriguez
+                                    </div>
+                                    <div class="testimonial-role">
+                                        Program Member Since 2024
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar avatar-2"></div>
+                                <div class="testimonial-content">
+                                    <p class="testimonial-text">
+                                        "I was skeptical about online learning, but the practical
+                                        focus and real examples convinced me. Everything I learned
+                                        directly applied to my situation."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        David Chen
+                                    </div>
+                                    <div class="testimonial-role">
+                                        Completed Program in 2024
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="community-cta-wrapper">
+                            <div class="community-cta-overlay"></div>
+                            <div class="community-cta-content">
+                                <h3 class="cta-final-title">
+                                    Ready to Start Building Real Skills?
+                                </h3>
+                                <p class="cta-final-text">
+                                    Join hundreds of others who've discovered that financial
+                                    recovery doesn't have to be complicated. Start with our
+                                    fundamentals course and see the difference structured learning
+                                    makes.
+                                </p><a href="./helpdesk.html" class="cta-final-button">Get Started
+                                Today</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>
+                            Contact Information
+                        </h3>
+                        <p>
+                            <strong>Address:</strong><br>
+                            149 Sayre St<br>
+                            Elizabeth, NJ 07208
+                        </p>
+                        <p>
+                            <strong>Phone:</strong> +302754029756
+                        </p>
+                        <p>
+                            <strong>Email:</strong> <a href=
+                            "mailto:contact@edahkind.github.io">contact@edahkind.github.io</a>
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Quick Links
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./">Home</a> <a href="./our-vision.html">About Us</a> <a href=
+                            "./certification-tracks.html">Learning Program</a> <a href=
+                            "./partner-organizations.html">Partners</a> <a href=
+                            "./helpdesk.html">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Legal
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./cookie-statement.html">Cookie Policy</a> <a href=
+                            "./privacy-rights.html">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                        © 2025 Edahkind. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div id="cookiePopup" class="cookie-popup">
+            <p>
+                Our website employs cookies to provide personalized content and analyze site
+                performance. These technologies help us deliver a better browsing experience and
+                understand how visitors interact with our platform.
+            </p>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept All
+                Cookies</button> <button class="cookie-btn cookie-reject" onclick=
+                "rejectCookies()">Decline All</button> <a href="./cookie-statement.html" class=
+                "cookie-btn cookie-learn">Cookie Settings</a>
+            </div>
+        </div>
+        <script>
+        function showCookiePopup() {
+        const popup = document.getElementById('cookiePopup');
+        const consent = localStorage.getItem('cookieConsent');
+        if (!consent) {
+        popup.classList.add('show');
+        }
+        }
+        function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        function rejectCookies() {
+        localStorage.setItem('cookieConsent', 'rejected');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(showCookiePopup, 1500);
+        });
+        </script>
+    </body>
+</html>

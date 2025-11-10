@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Edahkind - Expert Financial Recovery Strategies | Get Your Finances Back on Track
+        </title>
+        <meta name="description" content=
+        "Professional financial recovery services in Greece. Edahkind specializes in debt restructuring, financial planning, and wealth restoration strategies. Contact us at +302754029756.">
+        <meta name="keywords" content=
+        "financial recovery, debt restructuring, financial planning, wealth restoration, financial services Greece, debt management, financial consulting">
+        <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+        <link rel="preload" href="./landing_images/logo.svg" as="image">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href=
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href=
+        "https://cdn.jsdelivr.net/npm/aframe@1.7.1/src/style/aframe.min.css">
+        <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #fafafa;
+        overflow-x: hidden;
+        }
+        .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        }
+        header {
+        background: linear-gradient(135deg, #F4DBCB 0%, #E7B4A0 100%);
+        box-shadow: 0 2px 15px rgba(217, 141, 114, 0.1);
+        position: relative;
+        z-index: 100;
+        }
+        .header-container {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        min-height: 85px;
+        gap: 40px;
+        padding: 15px 0;
+        }
+        .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        z-index: 101;
+        position: relative;
+        }
+        .logo-section img {
+        height: 45px;
+        width: auto;
+        display: block;
+        }
+        .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        }
+        .brand-name {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        font-weight: 700;
+        color: #8b4513;
+        letter-spacing: -0.02em;
+        }
+        .brand-tagline {
+        font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+        color: #a0522d;
+        font-weight: 500;
+        opacity: 0.85;
+        }
+        .nav-section {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        }
+        nav ul {
+        display: flex;
+        list-style: none;
+        gap: clamp(15px, 3vw, 35px);
+        align-items: center;
+        }
+        nav a {
+        text-decoration: none;
+        color: #5d4037;
+        font-weight: 500;
+        font-size: clamp(0.85rem, 1.8vw, 1rem);
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+        }
+        nav a:hover {
+        background-color: rgba(139, 69, 19, 0.08);
+        color: #3e2723;
+        }
+        footer {
+        background: linear-gradient(135deg, #E7B4A0 0%, #D98D72 100%);
+        color: #3e2723;
+        padding: 50px 0 30px;
+        margin-top: auto;
+        }
+        .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+        margin-bottom: 35px;
+        }
+        .footer-section h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #3e2723;
+        letter-spacing: -0.01em;
+        }
+        .footer-section p, .footer-section a {
+        color: #5d4037;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 8px;
+        }
+        .footer-section a {
+        text-decoration: none;
+        transition: color 0.2s ease;
+        display: inline-block;
+        }
+        .footer-section a:hover {
+        color: #3e2723;
+        text-decoration: underline;
+        }
+        .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        }
+        .footer-bottom {
+        border-top: 1px solid rgba(93, 64, 55, 0.2);
+        padding-top: 25px;
+        text-align: center;
+        color: #5d4037;
+        font-size: 0.9rem;
+        }
+        .cookie-popup {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        right: 25px;
+        max-width: 420px;
+        background: #ffffff;
+        border: 1px solid #E7B4A0;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+        }
+        .cookie-popup.show {
+        display: block;
+        }
+        .cookie-popup p {
+        margin-bottom: 18px;
+        color: #2c3e50;
+        font-size: 0.9rem;
+        line-height: 1.6;
+        }
+        .cookie-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        }
+        .cookie-btn {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+        }
+        .cookie-accept {
+        background-color: #D98D72;
+        color: white;
+        }
+        .cookie-accept:hover {
+        background-color: #c77d67;
+        }
+        .cookie-reject {
+        background-color: #f5f5f5;
+        color: #555;
+        border: 1px solid #ddd;
+        }
+        .cookie-reject:hover {
+        background-color: #e8e8e8;
+        }
+        .cookie-learn {
+        background: none;
+        color: #D98D72;
+        text-decoration: underline;
+        border: none;
+        padding: 10px 5px;
+        }
+        .cookie-learn:hover {
+        color: #c77d67;
+        }
+        @media (max-width: 768px) {
+        .header-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+        min-height: auto;
+        padding: 20px 0;
+        }
+        .nav-section {
+        justify-content: center;
+        }
+        nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        }
+        nav a {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        }
+        .footer-links {
+        justify-content: center;
+        }
+        .cookie-popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        bottom: auto;
+        right: auto;
+        width: 85%;
+        max-width: 450px;
+        padding: 30px;
+        }
+        .cookie-popup p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 22px;
+        }
+        .cookie-buttons {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .cookie-btn {
+        min-height: 50px;
+        font-size: 18px;
+        padding: 15px 20px;
+        }
+        }
+        @media (max-width: 480px) {
+        .container {
+        padding: 0 15px;
+        }
+        .brand-name {
+        font-size: 1.1rem;
+        }
+        .brand-tagline {
+        font-size: 0.75rem;
+        }
+        nav a {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        }
+        }
+        .achievement-hero {
+        background: linear-gradient(135deg, #D98D72 0%, #E7B4A0 100%);
+        padding: 80px 20px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        }
+        .achievement-hero::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 200px;
+        height: 200px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transform: rotate(45deg);
+        }
+        .hero-content {
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+        }
+        .hero-title {
+        font-size: 3.2rem;
+        color: white;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero-subtitle {
+        font-size: 1.4rem;
+        color: rgba(255,255,255,0.95);
+        margin-bottom: 30px;
+        line-height: 1.6;
+        }
+        .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+        }
+        .stat-item {
+        background: rgba(255,255,255,0.15);
+        padding: 25px 15px;
+        border-radius: 12px;
+        backdrop-filter: blur(10px);
+        }
+        .stat-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: white;
+        display: block;
+        margin-bottom: 8px;
+        }
+        .stat-label {
+        font-size: 0.95rem;
+        color: rgba(255,255,255,0.9);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        }
+        .awards-showcase {
+        padding: 100px 20px;
+        background: #F4DBCB;
+        position: relative;
+        }
+        .awards-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        position: relative;
+        }
+        .section-header {
+        text-align: center;
+        margin-bottom: 70px;
+        }
+        .section-title {
+        font-size: 2.8rem;
+        color: #D98D72;
+        margin-bottom: 20px;
+        font-weight: 700;
+        }
+        .section-description {
+        font-size: 1.2rem;
+        color: #666;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.7;
+        }
+        .awards-timeline {
+        position: relative;
+        padding-left: 60px;
+        }
+        .awards-timeline::before {
+        content: '';
+        position: absolute;
+        left: 20px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: linear-gradient(to bottom, #D98D72, #E7B4A0);
+        }
+        .timeline-item {
+        position: relative;
+        margin-bottom: 50px;
+        background: white;
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(217, 141, 114, 0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .timeline-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(217, 141, 114, 0.25);
+        }
+        .timeline-item::before {
+        content: '';
+        position: absolute;
+        left: -55px;
+        top: 40px;
+        width: 16px;
+        height: 16px;
+        background: #D98D72;
+        border: 4px solid white;
+        border-radius: 50%;
+        box-shadow: 0 0 0 3px #D98D72;
+        }
+        .award-year {
+        font-size: 1.1rem;
+        color: #D98D72;
+        font-weight: 700;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        }
+        .award-title {
+        font-size: 1.6rem;
+        color: #333;
+        margin-bottom: 15px;
+        font-weight: 600;
+        }
+        .award-description {
+        font-size: 1rem;
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 20px;
+        }
+        .award-metrics {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+        }
+        .metric-badge {
+        background: linear-gradient(135deg, #E7B4A0, #F4DBCB);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        color: #D98D72;
+        font-weight: 600;
+        }
+        .recognition-gallery {
+        padding: 100px 20px;
+        background: white;
+        position: relative;
+        }
+        .gallery-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        }
+        .recognition-grid {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 80px;
+        }
+        .recognition-image {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        background-image: url('./landing_images/2056814973.jpg');
+        background-size: cover;
+        background-position: center;
+        min-height: 400px;
+        }
+        .recognition-content {
+        padding: 20px;
+        }
+        .recognition-title {
+        font-size: 2.4rem;
+        color: #333;
+        margin-bottom: 25px;
+        font-weight: 700;
+        line-height: 1.3;
+        }
+        .recognition-text {
+        font-size: 1.1rem;
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 30px;
+        }
+        .achievement-badges {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 25px;
+        margin-top: 50px;
+        }
+        .badge-item {
+        background: linear-gradient(135deg, #F4DBCB, white);
+        padding: 30px 20px;
+        border-radius: 15px;
+        text-align: center;
+        border: 2px solid #E7B4A0;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .badge-item:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(217, 141, 114, 0.2);
+        }
+        .badge-icon {
+        width: 60px;
+        height: 60px;
+        background: #D98D72;
+        border-radius: 50%;
+        margin: 0 auto 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        color: white;
+        }
+        .badge-title {
+        font-size: 1.2rem;
+        color: #333;
+        margin-bottom: 10px;
+        font-weight: 600;
+        }
+        .badge-description {
+        font-size: 0.95rem;
+        color: #666;
+        line-height: 1.5;
+        }
+        .cta-section {
+        background: linear-gradient(135deg, #333 0%, #555 100%);
+        padding: 60px 20px;
+        text-align: center;
+        margin-top: 50px;
+        }
+        .cta-content {
+        max-width: 600px;
+        margin: 0 auto;
+        }
+        .cta-title {
+        font-size: 2rem;
+        color: white;
+        margin-bottom: 20px;
+        font-weight: 700;
+        }
+        .cta-text {
+        font-size: 1.1rem;
+        color: rgba(255,255,255,0.9);
+        margin-bottom: 30px;
+        line-height: 1.6;
+        }
+        .cta-button {
+        display: inline-block;
+        background: #D98D72;
+        color: white;
+        padding: 18px 40px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        position: relative;
+        z-index: 10;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        }
+        .cta-button:hover {
+        background: #E7B4A0;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(217, 141, 114, 0.4);
+        }
+        @media (max-width: 768px) {
+        .hero-title {
+        font-size: 2.2rem;
+        }
+        .hero-subtitle {
+        font-size: 1.2rem;
+        }
+        .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        }
+        .stat-number {
+        font-size: 2rem;
+        }
+        .section-title {
+        font-size: 2.2rem;
+        }
+        .awards-timeline {
+        padding-left: 0;
+        padding-top: 40px;
+        }
+        .awards-timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 0;
+        bottom: auto;
+        width: 100%;
+        height: 3px;
+        }
+        .timeline-item::before {
+        left: 50%;
+        top: -20px;
+        transform: translateX(-50%);
+        }
+        .timeline-item {
+        margin-bottom: 40px;
+        }
+        .recognition-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        }
+        .recognition-image {
+        min-height: 250px;
+        }
+        .recognition-title {
+        font-size: 1.8rem;
+        }
+        .achievement-badges {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        }
+        .award-metrics {
+        justify-content: center;
+        }
+        .cta-title {
+        font-size: 1.6rem;
+        }
+        }
+        @media (max-width: 480px) {
+        .achievement-hero {
+        padding: 60px 15px;
+        }
+        .awards-showcase, .recognition-gallery {
+        padding: 60px 15px;
+        }
+        .timeline-item {
+        padding: 25px;
+        }
+        .stats-grid {
+        grid-template-columns: 1fr;
+        }
+        .stat-item {
+        padding: 20px 15px;
+        }
+        }
+        </style>
+        <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Edahkind",
+        "url": "https://edahkind.github.io",
+        "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "149 Sayre St",
+        "addressLocality": "Elizabeth",
+        "postalCode": "07208",
+        "addressCountry": "US"
+        },
+                  "telephone": "",
+          "email": "contact@edahkind.github.io",
+        "foundingDate": "2018",
+        "description": "Leading financial recovery education platform providing comprehensive learning programs and professional development in financial management strategies.",
+        "awardReceived": [
+        "Excellence in Financial Education Award 2024",
+        "Innovation in Learning Technology Recognition 2023",
+        "Client Success Achievement Award 2023"
+        ]
+        }
+        </script>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="header-container">
+                    <div class="logo-section">
+                        <img src="./landing_images/logo.svg" alt="Edahkind Logo">
+                        <div class="brand-text">
+                            <div class="brand-name">
+                                Edahkind
+                            </div>
+                            <div class="brand-tagline">
+                                Financial Recovery Experts
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav-section">
+                        <nav>
+                            <ul>
+                                <li>
+                                    <a href="./">Home</a>
+                                </li>
+                                <li>
+                                    <a href="./helpdesk.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="./our-vision.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="./certification-tracks.html">Learning Program</a>
+                                </li>
+                                <li>
+                                    <a href="./partner-organizations.html">Partners</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="achievement-hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Excellence in Financial Education
+                    </h1>
+                    <p class="hero-subtitle">
+                        Over seven years of proven success in transforming financial literacy
+                        through innovative learning approaches and measurable client outcomes.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">5,200+</span> <span class=
+                            "stat-label">Students Trained</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">12</span> <span class="stat-label">Industry
+                            Awards</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span> <span class="stat-label">Success
+                            Rate</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">7</span> <span class="stat-label">Years
+                            Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="awards-showcase">
+                <div class="awards-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            Award-Winning Track Record
+                        </h2>
+                        <p class="section-description">
+                            Our commitment to excellence has been recognized through multiple
+                            industry awards and certifications, reflecting our dedication to
+                            transforming financial education in Greece and beyond.
+                        </p>
+                    </div>
+                    <div class="awards-timeline">
+                        <div class="timeline-item">
+                            <div class="award-year">
+                                2024
+                            </div>
+                            <h3 class="award-title">
+                                Excellence in Financial Education Award
+                            </h3>
+                            <p class="award-description">
+                                Recognized by the Hellenic Financial Education Council for
+                                outstanding contribution to improving financial literacy across
+                                diverse demographics. This prestigious award acknowledged our
+                                innovative curriculum design and measurable impact on student
+                                outcomes.
+                            </p>
+                            <div class="award-metrics">
+                                <span class="metric-badge">98% Completion Rate</span> <span class=
+                                "metric-badge">1,800+ Graduates</span> <span class=
+                                "metric-badge">Industry Leading</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="award-year">
+                                2023
+                            </div>
+                            <h3 class="award-title">
+                                Innovation in Learning Technology Recognition
+                            </h3>
+                            <p class="award-description">
+                                Honored for developing cutting-edge educational methodologies that
+                                combine traditional financial principles with modern learning
+                                techniques. Our adaptive learning system has set new standards for
+                                financial education delivery.
+                            </p>
+                            <div class="award-metrics">
+                                <span class="metric-badge">40% Faster Learning</span> <span class=
+                                "metric-badge">Technology Pioneer</span> <span class=
+                                "metric-badge">Student Satisfaction 4.9/5</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="award-year">
+                                2023
+                            </div>
+                            <h3 class="award-title">
+                                Client Success Achievement Award
+                            </h3>
+                            <p class="award-description">
+                                Celebrated for exceptional client outcomes and long-term success
+                                metrics. This recognition highlights our focus on practical
+                                application and real-world results that extend far beyond the
+                                classroom experience.
+                            </p>
+                            <div class="award-metrics">
+                                <span class="metric-badge">92% Applied Knowledge</span>
+                                <span class="metric-badge">6-Month Follow-up</span> <span class=
+                                "metric-badge">Measurable Results</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="recognition-gallery">
+                <div class="gallery-container">
+                    <div class="recognition-grid">
+                        <div class="recognition-image"></div>
+                        <div class="recognition-content">
+                            <h2 class="recognition-title">
+                                Certified Excellence & Professional Standards
+                            </h2>
+                            <p class="recognition-text">
+                                Our educational programs meet the highest industry standards,
+                                backed by comprehensive certifications and continuous professional
+                                development. We maintain accreditation with leading financial
+                                education bodies and regularly update our curriculum to reflect
+                                current market conditions and regulatory requirements.
+                            </p>
+                            <p class="recognition-text">
+                                Every instructor holds advanced certifications in financial
+                                education, and our methodologies are peer-reviewed by industry
+                                experts. This ensures that students receive not just theoretical
+                                knowledge, but practical skills that translate directly to
+                                real-world success.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="achievement-badges">
+                        <div class="badge-item">
+                            <div class="badge-icon"></div>
+                            <h3 class="badge-title">
+                                Certified Training Provider
+                            </h3>
+                            <p class="badge-description">
+                                Accredited by European Financial Education Network with ongoing
+                                quality assurance reviews
+                            </p>
+                        </div>
+                        <div class="badge-item">
+                            <div class="badge-icon"></div>
+                            <h3 class="badge-title">
+                                Performance Excellence
+                            </h3>
+                            <p class="badge-description">
+                                Consistently achieving above-industry completion rates and student
+                                satisfaction scores
+                            </p>
+                        </div>
+                        <div class="badge-item">
+                            <div class="badge-icon"></div>
+                            <h3 class="badge-title">
+                                Outcome-Focused Approach
+                            </h3>
+                            <p class="badge-description">
+                                Measurable results with 6-month post-training success tracking and
+                                support
+                            </p>
+                        </div>
+                        <div class="badge-item">
+                            <div class="badge-icon"></div>
+                            <h3 class="badge-title">
+                                Innovation Leader
+                            </h3>
+                            <p class="badge-description">
+                                Pioneer in adaptive learning technologies for financial education
+                                delivery
+                            </p>
+                        </div>
+                    </div>
+                    <div class="cta-section">
+                        <div class="cta-content">
+                            <h2 class="cta-title">
+                                Experience Award-Winning Education
+                            </h2>
+                            <p class="cta-text">
+                                Join thousands of successful graduates who have transformed their
+                                financial understanding through our proven programs.
+                            </p><a href="./certification-tracks.html" class="cta-button">Explore
+                            Learning Programs</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>
+                            Contact Information
+                        </h3>
+                        <p>
+                            <strong>Address:</strong><br>
+                            149 Sayre St<br>
+                            Elizabeth, NJ 07208
+                        </p>
+                        <p>
+                            <strong>Phone:</strong> +302754029756
+                        </p>
+                        <p>
+                            <strong>Email:</strong> <a href=
+                            "mailto:contact@edahkind.github.io">contact@edahkind.github.io</a>
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Quick Links
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./">Home</a> <a href="./our-vision.html">About Us</a> <a href=
+                            "./certification-tracks.html">Learning Program</a> <a href=
+                            "./partner-organizations.html">Partners</a> <a href=
+                            "./helpdesk.html">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Legal
+                        </h3>
+                        <div class="footer-links">
+                            <a href="./cookie-statement.html">Cookie Policy</a> <a href=
+                            "./privacy-rights.html">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                        © 2025 Edahkind. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div id="cookiePopup" class="cookie-popup">
+            <p>
+                Our website employs cookies to provide personalized content and analyze site
+                performance. These technologies help us deliver a better browsing experience and
+                understand how visitors interact with our platform.
+            </p>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept All
+                Cookies</button> <button class="cookie-btn cookie-reject" onclick=
+                "rejectCookies()">Decline All</button> <a href="./cookie-statement.html" class=
+                "cookie-btn cookie-learn">Cookie Settings</a>
+            </div>
+        </div>
+        <script>
+        function showCookiePopup() {
+        const popup = document.getElementById('cookiePopup');
+        const consent = localStorage.getItem('cookieConsent');
+        if (!consent) {
+        popup.classList.add('show');
+        }
+        }
+        function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        function rejectCookies() {
+        localStorage.setItem('cookieConsent', 'rejected');
+        document.getElementById('cookiePopup').classList.remove('show');
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(showCookiePopup, 1500);
+        });
+        </script>
+    </body>
+</html>
